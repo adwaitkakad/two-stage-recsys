@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.so
+data/
+artifacts/
+artifacts_tt/

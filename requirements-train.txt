@@ -1,0 +1,6 @@
+# Training and tests.
+-r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+httpx>=0.27
+pytest>=8.0
